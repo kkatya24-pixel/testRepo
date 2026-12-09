@@ -10,9 +10,10 @@ The goal is to create a product landing page that satisfies all user stories and
 - **JavaScript** (optional) — smooth scroll, validation
 
 ## 🗂️ Project Structure
+```text
 product-landing-page/
 ├── index.html
 ├── styles.css
-├── assets/
-├── logo.svg
-└── images/
+└── assets/
+    ├── logo.svg
+    └── images/
